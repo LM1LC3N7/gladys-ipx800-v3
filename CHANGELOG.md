@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-03
+
 ### Security
 
 - `ws` 8.23.1 in the lock (GHSA-37g9-w4hg-h9qr, memory exhaustion from unbounded pong replies; dependency of the integration SDK).
@@ -88,7 +90,8 @@ the notes of the version's GitHub Release.
   a reading; the same address in two slots is refused; ids of an unknown slot
   get a plain refusal.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-ipx800-v3/compare/v0.2.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-ipx800-v3/compare/v0.2.3...HEAD
+[0.2.3]: https://github.com/LM1LC3N7/gladys-ipx800-v3/compare/v0.2.2...v0.2.3
 [0.2.2]: https://github.com/LM1LC3N7/gladys-ipx800-v3/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/LM1LC3N7/gladys-ipx800-v3/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/LM1LC3N7/gladys-ipx800-v3/compare/v0.1.1...v0.2.0
