@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.2.4] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of GCE Electronics (with its trademark notice)
@@ -94,7 +96,8 @@ the notes of the version's GitHub Release.
   a reading; the same address in two slots is refused; ids of an unknown slot
   get a plain refusal.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-ipx800-v3/compare/v0.2.3...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-ipx800-v3/compare/v0.2.4...HEAD
+[0.2.4]: https://github.com/LM1LC3N7/gladys-ipx800-v3/compare/v0.2.3...v0.2.4
 [0.2.3]: https://github.com/LM1LC3N7/gladys-ipx800-v3/compare/v0.2.2...v0.2.3
 [0.2.2]: https://github.com/LM1LC3N7/gladys-ipx800-v3/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/LM1LC3N7/gladys-ipx800-v3/compare/v0.2.0...v0.2.1
