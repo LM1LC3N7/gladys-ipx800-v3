@@ -255,3 +255,5 @@ back. They come back with the first successful read.
 - Three IPX800 V3 at most per integration.
 - The IPX800 is known by its address and port (see above).
 - http only (the IPX800 answers over http on the local network).
+
+GCE Electronics and its logo are trademarks of GCE Electronics SAS. This integration is unofficial and is not affiliated with, endorsed or sponsored by GCE Electronics SAS.

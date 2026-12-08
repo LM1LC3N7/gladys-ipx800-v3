@@ -273,3 +273,5 @@ remet pas. Ils reviennent à la première lecture réussie.
 - Trois IPX800 V3 au plus par intégration.
 - L’IPX800 est reconnu par son adresse et son port (voir plus haut).
 - http seulement (l’IPX800 répond en http sur le réseau local).
+
+GCE Electronics et son logo sont des marques de GCE Electronics SAS. Cette intégration est non officielle, sans lien avec GCE Electronics SAS ni approuvée par GCE Electronics SAS.

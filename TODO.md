@@ -316,3 +316,4 @@ everything off" would switch on).
 - m2: ask cce66 (Q8) whether `dnsstatus` stays "pending" in normal use without Internet; if so the all-zero rejection would block every read. Consider also requiring every relay at 0. Mutant N8 survives.
 - m3: tests for N18 (held Off lost when /data reads again), N10 (Rattacher marked done when its save failed), N15 (duplicate slot), N16 (TypeError on `ipx4:`).
 - m4: P4 and P5 are equivalent belts (proved by execution); keep them with a comment.
+- 2026-12-08 — Logo: permitted; header logo of https://www.gce-electronics.com/ (https://www.gce-electronics.com/wp-content/uploads/2026/08/GCE-electronics-logo-V2-1.png, 800x418, copied as is to assets/logo.png); https://www.gce-electronics.com/mentions-legales/ only has a general protection of the site (graphic charter included), no clause aimed at logos or marks; no brand or press page found; holder read in the same page: GCE ELECTRONICS, SAS.
